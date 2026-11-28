@@ -124,6 +124,8 @@ Returns `{"species": "Iris-setosa", "probabilities": {...}}`. Interactive docs a
 Code and docs: MIT © 2026 Rishabh Aryan. Iris data: CC BY 4.0 — Fisher, R. A. (1936), UCI Machine Learning Repository,
 doi:10.24432/C56C76.
 
+**Author · Scholar Profile:** [Rishabh Aryan](https://rishabh-bgp.github.io/scholar-profile/)
+
 ## 🔗 Other repositories by Rishabh Aryan
 
 | Repository | Description | Live |
